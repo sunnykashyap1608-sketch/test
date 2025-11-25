@@ -1,0 +1,70 @@
+java is scripting language.js is invented Brendan Eich in 1995.
+
+there are two type:-1. client side
+                    2. server side
+
+java script is a client side and PHP is a server side.
+HTML is not a case sensitive language butt java script is a case sensitive .
+java script extension is .js .
+
+In java script there are two type of comment:- 1.single line comment
+                                               2.multi-line comment 
+
+
+popup box ther are three types:- 1.alert
+                                 2.confirm
+                                 3.prompt
+
+
+there are three types of variable:1.var
+                                  2.let
+                                  3.const
+
+
+variable:- this is a oldest way to delare variable in java script.
+var declation are function-scoped or globally-sccoped.
+var allows both redeclartion and re assighnment within same scope.
+
+let is block-scoped. re-assighnment allows but redeclartion not allowed.
+
+const not allows re-assighnment and redeclartion.
+
+= assighnment operator
+== camparision operator
+=== 
+
+console shortcut keys is ctrl + shift+I
+
+data type in java script ther are to type:
+1.primitive            2.non-primitive
+number                  object                   
+sring                   array
+null                    
+boolean
+
+
+and = &
+or = ||
+
+type of loop
+1.for loop
+2.do-while-loop
+3.foreach
+4.for-in-loop
+
+
+for syntax=
+for(intialization,condition,increment/decrement)
+{
+    
+}
+
+
+function are fundamental building block.
+function are reusable block of code design to perform a parrticular task.
+function arree execcuted "called" or "invoked".
+syntax
+function functionName()
+{
+    document
+}
